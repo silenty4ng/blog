@@ -3,7 +3,9 @@ version: 6.0.0
 # Icarus theme variant, can be "default" or "cyberpunk"
 variant: default
 # Path or URL to the website's logo
-logo: /avatar.jpg
+# 以文字标识替代图片 Logo，配合宋体与宽字距呈现日式招牌感
+logo:
+    text: VICI CODE
 # Page metadata configurations
 head:
     # URL or path to the website's icon
@@ -19,10 +21,10 @@ head:
         # The start URL of the web application
         start_url: 
         # The default theme color for the application
-        theme_color: 
+        theme_color: '#faf9f5'
         # A placeholder background color for the application page to display
         # before its stylesheet is loaded
-        background_color: 
+        background_color: '#faf9f5'
         # The preferred display mode for the website
         display: standalone
         # Image files that can serve as application icons for different contexts
@@ -90,7 +92,7 @@ head:
         publisher: 
         # Page publisher logo (optional)
         # You should leave this blank for most of the time
-        publisher_logo: 
+        publisher_logo: https://www.vicicode.com/avatar.jpg
         # Page images (optional)
         # You should leave this blank for most of the time
         image: 
@@ -277,10 +279,8 @@ widgets:
         type: links
         # Names and URLs of the sites
         links:
-            沐小晨曦: http://omooo.top
-            昌维: https://blog.changwei.me
-            无邪: https://wuxiexie.github.io
-            Yuhang Song: https://yhscode.com
+            K5Web: https://k5.vicicode.com
+            蜀农 AI: https://ai.agriwis.com
     # Categories widget configurations
     -
         # Where should the widget be placed, left sidebar or right sidebar

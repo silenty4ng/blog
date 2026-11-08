@@ -11,7 +11,7 @@ updated: 2023/12/26 22:25
 ## 实现
 看到有 Go、PHP 语言实现的 DoH 服务器，于是弄了个 Python 实现的 DoH 服务器（兼容 RFC8484），可以使用 Nginx、Caddy 反向代理 `/dns-query` 接口完成部署。
 
-```
+```python
 """
 /*
  * @Author: Silent YANG 

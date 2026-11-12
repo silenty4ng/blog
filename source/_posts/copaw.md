@@ -12,6 +12,9 @@ updated: 2026/3/19 10:00
 ```
 apt install podman ufw
 ```
+
+<!-- more -->
+
 ## 配置防火墙
 在 /etc/ufw/after.rules 增加以下配置
 ```

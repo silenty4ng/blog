@@ -279,7 +279,7 @@ widgets:
         type: links
         # Names and URLs of the sites
         links:
-            K5Web: https://k5.vicicode.com
+            UVWeb: https://uv.vicicode.com
             蜀农 AI: https://ai.agriwis.com
     # Categories widget configurations
     -
